@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="A blooming pink and gold lotus">
+  <title>Lotus</title>
+  <defs>
+    <linearGradient id="lp1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe3ef"/><stop offset="55%" stop-color="#ff8fb1"/><stop offset="100%" stop-color="#e63e6d"/>
+    </linearGradient>
+    <linearGradient id="lp2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff3c4"/><stop offset="60%" stop-color="#ffd166"/><stop offset="100%" stop-color="#f77f00"/>
+    </linearGradient>
+    <linearGradient id="lp3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffc2d6"/><stop offset="100%" stop-color="#c9184a"/>
+    </linearGradient>
+    <linearGradient id="lf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38b000"/><stop offset="100%" stop-color="#006d5b"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .breathe { transform-box: fill-box; transform-origin: center 72%; animation: br 5s ease-in-out infinite alternate; }
+    @keyframes br { from { transform: scale(.94); } to { transform: scale(1.06); } }
+    .sp2 { animation: tw 2.8s ease-in-out infinite alternate; }
+    @keyframes tw { from { opacity: .2; } to { opacity: 1; } }
+  </style>
+  <g class="breathe">
+    <path d="M28 112 C52 104 76 118 82 138 C56 140 34 130 28 112 Z" fill="url(#lf)"/>
+    <path d="M132 112 C108 104 84 118 78 138 C104 140 126 130 132 112 Z" fill="url(#lf)" opacity=".92"/>
+    <path d="M80 16 C104 48 104 84 80 110 C56 84 56 48 80 16 Z" fill="url(#lp2)"/>
+    <path d="M36 42 C68 54 86 78 82 106 C56 102 36 80 36 42 Z" fill="url(#lp1)"/>
+    <path d="M124 42 C92 54 74 78 78 106 C104 102 124 80 124 42 Z" fill="url(#lp1)"/>
+    <path d="M20 82 C48 78 72 92 80 112 C54 118 28 106 20 82 Z" fill="url(#lp3)" opacity=".92"/>
+    <path d="M140 82 C112 78 88 92 80 112 C106 118 132 106 140 82 Z" fill="url(#lp3)" opacity=".92"/>
+    <path d="M60 62 C72 72 76 86 76 104 C64 98 58 82 60 62 Z" fill="#fff0f5" opacity=".52"/>
+    <path d="M100 62 C88 72 84 86 84 104 C96 98 102 82 100 62 Z" fill="#fff0f5" opacity=".52"/>
+    <circle cx="80" cy="104" r="9" fill="url(#lp2)"/>
+    <circle cx="80" cy="104" r="4" fill="#f77f00"/>
+  </g>
+  <circle class="sp2" cx="34" cy="24" r="3.2" fill="#ffd166"/>
+  <circle class="sp2" cx="128" cy="30" r="2.6" fill="#ff8fab" style="animation-delay:-1s"/>
+  <circle class="sp2" cx="142" cy="64" r="2" fill="#ffd166" style="animation-delay:-2s"/>
+  <circle class="sp2" cx="16" cy="62" r="2.2" fill="#c77dff" style="animation-delay:-1.4s"/>
+</svg>

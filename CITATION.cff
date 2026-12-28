@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+title: "పోతన తెలుగు భాగవతము — Telugu Bhagavatam (Andhra Bhagavatam)"
+message: "If you use this dataset, please cite it as below."
+type: dataset
+authors:
+  - given-names: "Sainath"
+    family-names: "Sapa"
+    affiliation: "GitHub — sainathsapa"
+date-released: 2026-12-28
+version: 1.0.0
+url: "https://github.com/sainathsapa/telugu-bhagavatam"
+repository-code: "https://github.com/sainathsapa/telugu-bhagavatam"
+abstract: >-
+  Bammera Pothana's Telugu rendering of the Srimad Bhagavatam, presented as
+  structured JSON. All 10,075 verses (padyams and gadyams) across 702
+  chapters (ghattas) and 12 skandams (14 parts: the fifth and tenth skandams
+  each appear as purva/uttara parts) are included. Every verse carries its
+  original lines, a word-by-word Telugu gloss (teeka), the traditional
+  prose meaning (bhavam), an expressive English rendering paced for reading
+  aloud, and a rich spoken-Telugu (pravachanam-style) explanation. Each
+  verse ends with an identifying closing line naming the Purana, Skanda,
+  chapter and verse number. Intended for personal, devotional, educational
+  and other non-commercial use, and as a clean machine-readable corpus for
+  search, narration/TTS, study and application development.
+keywords:
+  - Pothana
+  - Bammera Pothana
+  - Telugu Bhagavatam
+  - Andhra Bhagavatam
+  - Srimad Bhagavatam
+  - Bhagavata Purana
+  - Prahlada
+  - Telugu literature
+  - Telugu corpus
+  - pravachanam
+  - JSON dataset
+identifiers:
+  - type: url
+    value: "https://github.com/sainathsapa/telugu-bhagavatam"
+    description: "Project repository and canonical source of this dataset"
+references:
+  - type: book
+    title: "The Srimad Bhagavatam, rendered in Telugu by Bammera Pothana (Andhra Bhagavatam)"
+    authors:
+      - given-names: "Bammera"
+        family-names: "Pothana"
+    notes: "The classical Telugu work on which this JSON dataset is based."
